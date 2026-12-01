@@ -1,0 +1,25 @@
+{
+ "name": "Mis migra\u00f1as",
+ "short_name": "Migra\u00f1as",
+ "description": "Diario y calendario de migra\u00f1as",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#faf7ff",
+ "theme_color": "#7a55c7",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
